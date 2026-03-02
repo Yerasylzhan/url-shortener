@@ -1,0 +1,25 @@
+{
+  "name": "url-shortener-backend",
+  "version": "1.0.0",
+  "description": "URL Shortener & Preview — Backend API",
+  "main": "src/index.js",
+  "scripts": {
+    "dev": "nodemon src/index.js",
+    "start": "node src/index.js",
+    "prisma:generate": "npx prisma generate",
+    "prisma:migrate": "npx prisma migrate dev --name init",
+    "setup": "npm install && npx prisma generate && npx prisma migrate dev --name init"
+  },
+  "dependencies": {
+    "@prisma/client": "^6.9.0",
+    "cors": "^2.8.5",
+    "express": "^4.21.0",
+    "express-validator": "^7.2.0",
+    "nanoid": "^3.3.7",
+    "open-graph-scraper": "^6.8.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.0",
+    "prisma": "^6.9.0"
+  }
+}
